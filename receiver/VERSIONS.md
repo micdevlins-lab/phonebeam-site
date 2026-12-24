@@ -2,7 +2,7 @@
 
 `index.html` in this folder is the fixed address registered with Google Cast. It is the version folder's `index.html` with its three file paths pointing to that folder.
 
-Live version: v1
+Live version: v2
 
 To release, add a complete new folder, publish it and check it. Then, in a second commit, change `v1` to the new folder in all three paths in `index.html` and update this file. To roll back, change the three paths back. All three must name the same folder. Never edit a version folder after release. Keep at least the last two good versions. GitHub Pages lets pages be cached for 10 minutes, so allow at least that long for a change to reach TVs.
 
