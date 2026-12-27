@@ -6,6 +6,21 @@ Live version: v2
 
 To release, add a complete new folder, publish it and check it. Then, in a second commit, change `v1` to the new folder in all three paths in `index.html` and update this file. To roll back, change the three paths back. All three must name the same folder. Never edit a version folder after release. Keep at least the last two good versions. GitHub Pages lets pages be cached for 10 minutes, so allow at least that long for a change to reach TVs.
 
+## v3, 27 December 2026
+
+TV test: not tested on a TV from this address yet.
+
+Source: PhoneBeam commit 035d2dd228796363e4ba5bd9b1b1027d106aa64c.
+
+SHA-256:
+
+```
+b1540fe53d65f114c9865ad838e46eb6812e494a2ebbcc261ad81d76274b2615  index.html
+b24679bda01bfee2e4d8d58471023d455082b1061ca54754b4967561d6b73cb9  playout.js
+a7ec9b593955ef10e74b7d6e57114afff69c06f8a53990b3792d8d222c292a66  receiver.js
+4c91b8d155094ccdfc5c9b4c82b70e64f15514ddc1b4abf383a13bc92239b4dd  screen.css
+```
+
 ## v2, 24 December 2026
 
 TV test: not tested on a TV from this address yet.

@@ -1,0 +1,7 @@
+html,body,video,main{position:absolute;inset:0;margin:0;width:100%;height:100%;overflow:hidden;background:black;color:white;font:3vh system-ui,sans-serif}
+video{object-fit:contain}
+main{display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(ellipse at 37% 110%,#26479d,transparent 60%),radial-gradient(ellipse at 85% 0%,#48285e,transparent 55%),#080b20}
+main[hidden]{display:none}
+svg{width:16vh;color:#c6ddff}
+h1{font-size:7vh;letter-spacing:-.05em;margin:3vh 0 1vh}
+p{color:#c1cfef;margin:0}
